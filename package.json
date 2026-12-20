@@ -28,7 +28,7 @@
         "typescript": "6.0.3",
         "typescript-eslint": "8.75.0",
         "vitest": "4.1.11",
-        "wrangler": "4.172.1"
+        "wrangler": "4.175.0"
     },
     "overrides": {
         "agents": "$agents",
